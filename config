@@ -1,0 +1,21 @@
+theme = Firefly Traditional
+window-padding-x = 0
+window-padding-y = 0
+window-decoration = none
+maximize = true
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+macos-option-as-alt = true
+confirm-close-surface = false
+
+keybind = cmd+k=text:\x0c
+keybind = alt+left=esc:[1;3D
+keybind = alt+right=esc:[1;3C
+keybind = alt+up=esc:[1;3A
+keybind = alt+down=esc:[1;3B
+keybind = alt+shift+left=esc:[1;4D
+keybind = alt+shift+right=esc:[1;4C
+keybind = alt+shift+up=esc:[1;4A
+keybind = alt+shift+down=esc:[1;4B
